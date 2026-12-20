@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lean4Quest (LeanQuest) — Official Support / 官方支持</title>
+  <style>
+    :root {
+      --bg: #f6f7fb;
+      --card: #ffffff;
+      --text: #181c2e;
+      --muted: #5b6378;
+      --accent: #4f46e5;
+      --accent-soft: #eef0ff;
+      --border: #e4e7f2;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans GB", "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap { max-width: 780px; margin: 0 auto; padding: 36px 20px 64px; }
+    header {
+      background: linear-gradient(135deg, #312e81 0%, #4f46e5 60%, #6366f1 100%);
+      color: #fff;
+      border-radius: 22px;
+      padding: 32px 28px;
+      margin-bottom: 24px;
+      box-shadow: 0 12px 30px rgba(79, 70, 229, 0.18);
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(255,255,255,0.18);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+    h1 { margin: 0 0 8px; font-size: 30px; letter-spacing: -0.02em; }
+    header p { margin: 0; opacity: 0.92; font-size: 15px; }
+    .nav { display: flex; gap: 12px; margin-top: 20px; flex-wrap: wrap; }
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      padding: 10px 18px;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 14px;
+    }
+    .btn-primary { background: #fff; color: var(--accent); }
+    .btn-ghost { background: rgba(255,255,255,0.16); color: #fff; border: 1px solid rgba(255,255,255,0.28); }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 24px 26px;
+      margin-bottom: 18px;
+    }
+    h2 { margin: 0 0 12px; font-size: 19px; color: var(--text); }
+    h3 { margin: 16px 0 6px; font-size: 15px; color: var(--accent); }
+    p, li { color: var(--muted); font-size: 15px; }
+    ul { padding-left: 20px; margin: 8px 0 0; }
+    code {
+      background: var(--accent-soft);
+      color: var(--accent);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 13px;
+    }
+    footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 28px; }
+    footer a { color: var(--accent); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="badge">iOS &bull; Lean 4 Interactive Theorem Proving</div>
+      <h1>Lean4Quest (LeanQuest)</h1>
+      <p>Lean 4 证明工坊 &mdash; 官方技术支持与常见问题 / Official Support &amp; FAQ</p>
+      <div class="nav">
+        <a class="btn btn-primary" href="https://github.com/cindywu798/LeanQuest/issues/new" target="_blank" rel="noopener">Open a Support Request / 提交反馈</a>
+        <a class="btn btn-ghost" href="./privacy.html">Privacy Policy / 隐私政策</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>关于 Lean4Quest / About Lean4Quest</h2>
+      <p><strong>Lean4Quest</strong>（应用内名称 <strong>LeanQuest · Lean 4 证明工坊</strong>）是一款纯原生、可完全离线运行的 Lean 4 交互式定理证明学习应用，包含 4 大章节 16 节中文闯关课程、实时 Infoview 目标状态视图、移动端数学符号键盘栏、自由证明工坊沙盒、19 条 Tactic 速查手册，以及每日学习打卡与错题本。</p>
+      <p><strong>Lean4Quest</strong> (in-app name: <strong>LeanQuest</strong>) is a 100% offline-friendly native SwiftUI interactive Lean 4 theorem-proving tutor (Simplified Chinese curriculum) featuring 16 interactive lessons across 4 chapters, a live step-by-step Infoview goal inspector, a custom Lean math symbol toolbar, a Proof Sandbox, a 19-tactic Reference Manual, and local daily streak &amp; mistake tracking.</p>
+    </section>
+
+    <section>
+      <h2>常见问题 / Frequently Asked Questions</h2>
+
+      <h3>1. 如何输入 Lean 4 数学符号（→、∀、∃、∧、∨、ℕ）？</h3>
+      <p>在「学习」关卡的证明工作台或「证明工坊」中，直接点击底部符号栏即可一键插入常用符号；也可以在代码编辑器中开启「反斜杠自动转 Unicode」，输入如 <code>\to </code>、<code>\iff </code>、<code>\forall </code> 等自动替换。</p>
+
+      <h3>2. 如何查看每一步 Tactic 执行后的 Goal 变化？</h3>
+      <p>点击「分步推演」卡片中的任意一行（如 <code>L1</code>、<code>L2</code>），顶部 Infoview 面板会立即回溯展示该行执行后的假设上下文与剩余子目标。</p>
+
+      <h3>3. 是否需要联网或注册账号？学习进度保存在哪里？</h3>
+      <p>不需要注册账号，也不需要联网。所有课程进度、打卡记录、收藏的 Tactic 与错题笔记均仅保存在您本机设备中。您可以在「打卡统计」页面右上角点击重置图标清空本地进度。</p>
+
+      <h3>4. How can I get help or report a bug? / 如何联系开发者？</h3>
+      <p>如果您遇到任何问题、课程内容建议或 Tactic 推演反馈，请点击上方按钮在 GitHub 提交工单，我们通常会在 2 个工作日内回复：</p>
+      <ul>
+        <li>Support Tracker: <a href="https://github.com/cindywu798/LeanQuest/issues" target="_blank" rel="noopener">https://github.com/cindywu798/LeanQuest/issues</a></li>
+        <li>Developer / 开发者：Xintian Wu</li>
+      </ul>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 Xintian Wu &middot; Lean4Quest (<code>com.cindy.LeanQuest</code>) &middot; <a href="./privacy.html">Privacy Policy / 隐私政策</a></p>
+    </footer>
+  </div>
+</body>
+</html>
